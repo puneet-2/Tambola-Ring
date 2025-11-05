@@ -1,0 +1,7 @@
+{
+  "name": "Tambola King",
+  "description": "A digital Tambola (Housie) game where users can play with friends or online. The app features AI-powered number calling with fun slang, multiple winning patterns, and a virtual coin system.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
